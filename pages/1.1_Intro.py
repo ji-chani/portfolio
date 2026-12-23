@@ -33,7 +33,7 @@ with col1_intro:
     and its fuse with **Topological Data Analysis**.
 
     Aside from research, I served as a Teaching Associate at UPLB, sharing my expertise and knowledge in my domain of study.
-    I've worked with on numerous projects that uses techniques I learned from class and independent studies.
+    I've worked on numerous projects that uses techniques I learned from class and independent studies.
     These projects mainly focus on Filipino sign language recognition, breast cancer classification, heart disase diagnosis,
     and decision support systems.
     
